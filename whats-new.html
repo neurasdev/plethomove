@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+
+<title>PlethoMove — What’s New in 2.0.0</title>
+<meta name="description" content="Discover the ten major improvements in PlethoMove 2.0.0."/>
+
+<style>
+:root{
+--bg:#0b1020;
+--card:rgba(255,255,255,0.06);
+--text:#eef2ff;
+--muted:#b7c0e0;
+--accent:#6ea8ff;
+--accent2:#9c7bff;
+--line:rgba(255,255,255,0.10);
+--shadow:0 18px 40px rgba(0,0,0,0.28);
+}
+
+*{box-sizing:border-box;}
+
+body{
+margin:0;
+font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text",Helvetica,Arial,sans-serif;
+background:linear-gradient(180deg,var(--bg) 0%,#111936 100%);
+color:var(--text);
+}
+
+.wrap{
+max-width:980px;
+margin:0 auto;
+padding:28px 20px 70px;
+}
+
+a{color:#a9c8ff;text-decoration:none;}
+a:hover{text-decoration:underline;}
+
+.topbar{
+display:flex;
+align-items:center;
+gap:14px;
+margin-bottom:30px;
+}
+
+.topbar img{
+width:54px;
+height:54px;
+border-radius:14px;
+box-shadow:var(--shadow);
+background:white;
+}
+
+.brand{
+font-size:24px;
+font-weight:700;
+}
+
+.page-card{
+background:var(--card);
+border:1px solid var(--line);
+border-radius:20px;
+box-shadow:var(--shadow);
+padding:28px;
+}
+
+h1{
+font-size:clamp(30px,5vw,48px);
+line-height:1.08;
+margin:0 0 20px;
+}
+
+h2{
+font-size:28px;
+margin-top:34px;
+margin-bottom:14px;
+}
+
+p, li{
+font-size:18px;
+line-height:1.75;
+color:var(--muted);
+}
+
+ul{
+margin:10px 0 0 0;
+padding-left:24px;
+}
+
+.btn-row{
+display:flex;
+gap:12px;
+flex-wrap:wrap;
+margin-bottom:24px;
+}
+
+.btn{
+display:inline-block;
+padding:13px 18px;
+border-radius:12px;
+font-weight:600;
+border:1px solid transparent;
+}
+
+.btn-primary{
+background:linear-gradient(90deg,var(--accent),var(--accent2));
+color:white;
+box-shadow:var(--shadow);
+}
+
+.btn-secondary{
+border-color:var(--line);
+color:var(--text);
+background:rgba(255,255,255,0.04);
+}
+
+.footer{
+margin-top:34px;
+padding-top:22px;
+border-top:1px solid var(--line);
+color:var(--muted);
+font-size:14px;
+}
+body{min-height:100vh;}
+.page-card h2{font-size:clamp(21px,3vw,28px);}
+.release-section{border-top:1px solid var(--line);margin-top:28px;padding-top:4px;}
+.release-section p:last-child{margin-bottom:0;}
+.release-end{margin-top:32px;padding-top:20px;border-top:1px solid var(--line);}
+.btn:focus-visible{outline:3px solid var(--accent);outline-offset:4px;}
+@media(max-width:600px){.page-card{padding:20px;}p,li{font-size:16px;}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="topbar"><a href="index.html" aria-label="PlethoMove home"><img src="icon_1024.png" alt="PlethoMove icon"></a><div class="brand">PlethoMove</div></header>
+<nav class="btn-row" aria-label="Page navigation"><a class="btn btn-secondary" href="index.html">← Back to Main Page</a></nav>
+<main class="page-card">
+<h1>PlethoMove 2.0.0 — A Major Upgrade in Speed, Reliability, and User Experience!</h1>
+<section class="release-section"><h2>1. Over 10x Faster Wireless File Transfers</h2>
+<p>A completely redesigned wireless transfer engine delivers dramatically improved transfer speeds by migrating from the MultipeerConnectivity framework to the modern Network framework.</p>
+<ul><li>Version 1.0.2: MultipeerConnectivity framework.</li><li>Version 2.0.0: Network framework (NWConnection), utilizing TCP and TLS for high-speed, secure, encrypted file transfer.</li></ul>
+<p>In our testing, transferring 5 GB of files took approximately 40 minutes with version 1.0.2, compared to just 3 minutes with version 2.0.0.</p></section>
+<section class="release-section"><h2>2. More Accurate Transfer Progress and Time Estimates</h2>
+<p>The new byte-based progress calculation replaces the previous file-count-based approach, providing more accurate real-time progress, transfer speeds, and estimated remaining time, regardless of individual file sizes.</p></section>
+<section class="release-section"><h2>3. New Stop, Resume, and Forget Functions</h2>
+<p>Stop and resume transfers without having to start over, or use Forget to discard an unfinished transfer. PlethoMove maintains a persistent transfer journal that preserves the original file order and remembers the last completed file. Improved automatic recovery helps resume transfers after incoming phone calls or other temporary interruptions.</p></section>
+<section class="release-section"><h2>4. Automatic Screen Lock and Sleep Prevention</h2>
+<p>No need to manually change your iPhone&#x27;s Auto-Lock or MacBook&#x27;s sleep settings before starting a large transfer. PlethoMove automatically prevents idle screen locking on iPhone and idle system sleep on Mac during active transfers, allowing you to keep your preferred power-saving settings even when transferring large amounts of data.</p></section>
+<section class="release-section"><h2>5. Custom Device Names</h2>
+<p>Personalize your device name for easier identification, discovery, and pairing, especially when multiple devices are nearby.</p></section>
+<section class="release-section"><h2>6. Improved Direct Saving to Photos</h2>
+<p>Enjoy a smoother Mac-to-iPhone transfer experience, with supported photos and videos automatically saved directly to your iPhone&#x27;s Photos library.</p></section>
+<section class="release-section"><h2>7. New Oldest-First Photo Sorting Option</h2>
+<p>Choose between newest-first and oldest-first arrangements when selecting photos and videos, making it easier to organize and transfer your media in your preferred chronological order.</p></section>
+<section class="release-section"><h2>8. Improved Edited Video Transfer</h2>
+<p>Fixed an issue where edited or trimmed videos could be transferred as still images instead of complete videos.</p></section>
+<section class="release-section"><h2>9. Expanded File Selection on iPhone</h2>
+<p>In addition to the &quot;Pick from Recent Photos and Videos&quot; function, the new &quot;Pick from Files&quot; function allows you to select and transfer documents and other files directly from the iPhone&#x27;s Files app, providing greater flexibility for everyday file transfers.</p></section>
+<section class="release-section"><h2>10. Legacy Transfer Engine for Backward Compatibility</h2>
+<p>PlethoMove 2.0.0 retains the original transfer engine as an optional Legacy Mode, allowing backward compatibility with devices still running version 1.0.2.</p><p>Due to its significantly slower transfer speeds, Legacy Mode is recommended only when backward compatibility is necessary. For optimal performance, we recommend upgrading all participating devices to version 2.0.0.</p></section>
+<div class="release-end"><p>Upgrade to PlethoMove 2.0.0 and experience a faster, smarter, more flexible, and more reliable way to transfer large amounts of photos, videos, and files wirelessly between your devices!</p>
+<a class="btn btn-secondary" href="index.html">← Back to Main Page</a></div>
+</main>
+</div>
+</body>
+</html>
