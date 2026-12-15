@@ -152,7 +152,7 @@ border-radius:6px;
 <h1>User Guide</h1>
 
 <p>
-PlethoMove transfers files directly between nearby iPhone and Mac devices using Apple’s MultipeerConnectivity framework.
+PlethoMove 2.0.0 transfers files directly between nearby iPhone and Mac devices using the Network framework (NWConnection) with TCP and TLS for secure, encrypted file transfers. The original MultipeerConnectivity framework remains available in Legacy Mode.
 </p>
 
 <h2>Setup & Connection</h2>
@@ -160,8 +160,8 @@ PlethoMove transfers files directly between nearby iPhone and Mac devices using 
 <ol>
 <li>Install PlethoMove on both your iPhone (iOS) and MacBook (macOS), then open the app on both devices.</li>
 <li>Turn on Wi-Fi and Bluetooth on both devices.</li>
-<li>Advertising and browsing start automatically when both apps are open.</li>
-<li>Tap the blue "Connect" button. When it turns green, the devices are connected.</li>
+<li>Advertising and browsing start automatically when both apps are open. You may choose to change the name of your device.</li>
+<li>Tap the blue "Connect" button. Verify that the matching codes are identical, then select "Accept Matching Codes" on both the iPhone and the MacBook. When the Connect button turns green, the devices are connected.</li>
 </ol>
 
 <h2>Select & Send Files</h2>
@@ -173,12 +173,12 @@ PlethoMove transfers files directly between nearby iPhone and Mac devices using 
 Select files just like in the Photos app (including swipe selection). A banner shows estimated export and transfer time to help you plan. If you exceed available storage, a red "Maximum allowable selection reached" message will appear to prevent failed transfers.
 </li>
 
-<li>Tap the blue "Add" button to begin.</li>
+<li>Tap the blue "Add" button to add the selected files.</li>
 
-<li>On MacBook, click "Accept" when prompted.</li>
+<li>Click the blue "Send" button to start the transfer.</li>
 
 <li>
-Transfer begins immediately. A progress bar appears on both devices, with remaining time shown on iPhone. When it reaches 100% and disappears, the transfer is complete.
+Transfer begins immediately. A progress bar appears on both devices, showing the percentage transferred, the number of files transferred, the communication speed, and the estimated remaining time (ETA). When it reaches 100% and disappears, the transfer is complete.
 </li>
 </ol>
 
@@ -234,34 +234,31 @@ No login or account is required. All transfers stay on your local network—noth
 Both devices must be on the same Wi-Fi network with Bluetooth enabled.
 </p>
 
-<h2>Tips & Troubleshooting</h2>
+<h2>Tips &amp; Troubleshooting</h2>
+
+<ul>
+<li><strong>Automatic Power Management:</strong> PlethoMove automatically prevents idle screen locking on iPhone and idle system sleep on MacBook during active transfers. There is no need to manually change your device's Auto-Lock or sleep settings.</li>
+<li><strong>Transfer Interruptions:</strong> Transfers may be temporarily interrupted when answering phone calls or switching to other apps. PlethoMove automatically attempts to reconnect and resume the transfer when possible.</li>
+<li><strong>Stop, Resume, and Forget:</strong> You can stop a transfer and resume it later without retransferring previously completed files. Use Forget if you wish to discard an unfinished transfer.</li>
+<li><strong>Connection or Transfer Issues:</strong> If a connection becomes unstable or a transfer becomes unusually slow, try stopping and resuming the transfer. If the issue persists, stop the transfer, disconnect, tap Refresh on both devices, reconnect, and resume the transfer.</li>
+<li><strong>Legacy Mode:</strong> Enable Legacy Mode only when transferring files to or from a device running PlethoMove 1.0.2. For optimal transfer speeds, use version 2.0.0 on both devices.</li>
+<li><strong>App Unresponsive:</strong> If the app becomes unresponsive, restart the app or your device. If the issue persists, consider reinstalling the app after backing up any files stored within it.</li>
+</ul>
+
+<h2>Pro Tips</h2>
 
 <p>
-* Power saving: Disable auto-lock to avoid interruptions during long transfers.
+If the wireless communication speed is unusually low, such as below <strong>2 MB/s</strong>, try re-establishing the connection:
 </p>
-
+<ol>
+<li>If a transfer is in progress, click or tap "Stop" and disconnect.</li>
+<li>Click or tap "Refresh Nearby Devices" on both the iPhone and MacBook.</li>
+<li>Select the nearby device and click or tap "Connect".</li>
+<li>Verify that the codes match and select "Accept Matching Codes" on both devices.</li>
+<li>Resume the unfinished transfer, if applicable.</li>
+</ol>
 <p>
-iPhone: Settings → Display & Brightness → Auto-Lock → Never
-</p>
-
-<p>
-MacBook: System Settings → Battery → Options → Enable “Prevent automatic sleeping” and set “Put hard disk to sleep” to Never
-</p>
-
-<p>
-* Transfers may be interrupted if you leave the PlethoMove app -
-</p>
-
-<p>
-for example, when answering calls or switching to apps like WhatsApp or LINE.
-</p>
-
-<p>
-* If the app becomes unresponsive, restart your iPhone.
-</p>
-
-<p>
-If the issue continues, uninstall and reinstall the app.
+Re-establishing the connection gives PlethoMove another opportunity to establish a wireless link that may offer better communication conditions and faster transfer speeds. A typical transfer speed is around <strong>20 MB/s</strong> under favorable conditions. Actual speeds vary depending on the devices and wireless environment, and reconnecting does not guarantee a faster link.
 </p>
 
 </div>
