@@ -124,6 +124,9 @@ font-size:14px;
 }
 
 code{
+      white-space:normal;
+      overflow-wrap:anywhere;
+      word-break:break-word;
 color:#eef2ff;
 background:rgba(255,255,255,0.08);
 padding:2px 6px;
@@ -161,7 +164,7 @@ PlethoMove 2.0.0 transfers files directly between nearby iPhone and Mac devices 
 <li>Install PlethoMove on both your iPhone (iOS) and MacBook (macOS), then open the app on both devices.</li>
 <li>Turn on Wi-Fi and Bluetooth on both devices.</li>
 <li>Advertising and browsing start automatically when both apps are open. You may choose to change the name of your device.</li>
-<li>Tap the blue "Connect" button. Verify that the matching codes are identical, then select "Accept Matching Codes" on both the iPhone and the MacBook. See "Connected - either device may choose files and send" for successful connection. </li>
+<li>Tap the blue "Connect" button. Verify that the matching codes are identical, then select "Accept Matching Codes" on both the iPhone and the MacBook. Connection is successful when seeing "Connected - either device may choose files and send". </li>
 </ol>
 
 <h2>Select & Send Files</h2>
@@ -238,7 +241,7 @@ Both devices must be on the same Wi-Fi network with Bluetooth enabled.
 
 <ul>
 <li><strong>Automatic Power Management:</strong> PlethoMove automatically prevents idle screen locking on iPhone and idle system sleep on MacBook during active transfers. There is no need to manually change your device's Auto-Lock or sleep settings.</li>
-<li><strong>Transfer Interruptions:</strong> Transfers may be temporarily interrupted when answering phone calls or switching to other apps. PlethoMove automatically attempts to reconnect and resume the transfer when possible.</li>
+<li><strong>Transfer Interruptions:</strong> Transfers may be temporarily interrupted when answering phone calls or switching to other apps. If a PlethoMove transfer is interrupted, simply reconnect, re-accept the matching codes, then choose "Resume Last Round of Transfer" to tell PlethoMove to pick up from where it was interrupted and continue the transfer.</li>
 <li><strong>Stop, Resume, and Forget:</strong> You can stop a transfer and resume it later without retransferring previously completed files. Use Forget if you wish to discard an unfinished transfer.</li>
 <li><strong>Connection or Transfer Issues:</strong> If a connection becomes unstable or a transfer becomes unusually slow, try stopping and resuming the transfer. If the issue persists, stop the transfer, disconnect, tap Refresh on both devices, reconnect, and resume the transfer.</li>
 <li><strong>Legacy Mode:</strong> Enable Legacy Mode only when transferring files to or from a device running PlethoMove 1.0.2. For optimal transfer speeds, use version 2.0.0 on both devices.</li>
